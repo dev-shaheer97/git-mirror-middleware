@@ -1,0 +1,16 @@
+[
+  {
+    "name": "image-automation-lsi",
+    "url": "https://github.com/your-org/image-automation-lsi.git",
+    "branch": "main",
+    "archiveMode": "both",
+    "retention": 30
+  },
+  {
+    "name": "platform-infra",
+    "url": "https://github.com/your-org/platform-infra.git",
+    "branch": "main",
+    "archiveMode": "bundle",
+    "tokenEnv": "GITHUB_TOKEN_INFRA"
+  }
+]
